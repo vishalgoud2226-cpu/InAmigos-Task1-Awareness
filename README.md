@@ -50,4 +50,4 @@ Follow the mission on social media:
 - **Hashtags:** `#InAmigos` `#SocialSocialImpact` `#Volunteer`
 
 ---
-Developed with ❤️ by **[Your Name]** during the InAmigos Foundation Internship.
+Developed with ❤️ by **Vishal Goud** during the InAmigos Foundation Internship.
