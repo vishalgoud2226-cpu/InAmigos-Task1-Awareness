@@ -3,7 +3,7 @@
 This project is a responsive and interactive awareness webpage developed as part of **Task 1** for the **InAmigos Foundation Web Development Internship**. It aims to spread awareness about the NGO's initiatives, projects, and social impact.
 
 ## 🚀 Live Demo
-[View Live Site on Vercel](#) *(Add your Vercel link here after deployment)*
+[View Live Site on Vercel](https://in-amigos-task1-awareness.vercel.app/)
 
 ## ✨ Key Features
 - **Responsive Design:** Optimized for Desktops, Tablets, and Mobile devices.
